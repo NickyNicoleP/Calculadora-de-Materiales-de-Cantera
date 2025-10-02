@@ -1,0 +1,147 @@
+/* --- Importar una fuente elegante de Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* --- Estilos Generales --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFF8FB; /* Un rosa muy pálido para el fondo */
+    color: #444;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Contenedor Principal --- */
+.container {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(216, 27, 96, 0.15); /* Sombra rosada suave */
+    max-width: 1400px;
+    width: 100%;
+    border: 1px solid #FCE4EC;
+}
+
+/* --- Títulos --- */
+h1, h2 {
+    color: #AD1457; /* Un tono de magenta oscuro para el texto principal */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-weight: 600;
+    border-bottom: 2px solid #F472B6; /* Un rosa medio para el borde */
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* --- Estructura Principal --- */
+.main-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.input-section {
+    flex: 1;
+    min-width: 400px;
+}
+
+.plot-section {
+    flex: 2;
+    min-width: 600px;
+    min-height: 550px;
+}
+
+#plot {
+    width: 100%;
+    height: 100%;
+}
+
+/* --- Tablas e Inputs --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+td, th {
+    padding: 12px;
+    text-align: center;
+}
+
+input[type="number"] {
+    width: 70px;
+    padding: 10px;
+    border: 1px solid #FCE4EC;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1em;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #D81B60;
+    box-shadow: 0 0 8px rgba(216, 27, 96, 0.2);
+}
+
+/* --- Botones de Métodos --- */
+.method-buttons {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.method-buttons button {
+    background: linear-gradient(45deg, #D81B60, #F06292); /* Gradiente rosado */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 22px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(216, 27, 96, 0.2);
+}
+
+.method-buttons button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(216, 27, 96, 0.3);
+}
+
+/* --- Contenedor de Resultados --- */
+#results-container {
+    margin-top: 20px;
+    background: #FCE4EC; /* Rosa claro de fondo */
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #D81B60; /* Borde rosa principal */
+}
+
+#results-container p {
+    font-size: 1.1em;
+    margin: 10px 0;
+    text-align: left;
+    color: #58082A;
+}
+
+#results-container b {
+    color: #AD1457;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Materiales de Cantera 3D</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Materiales de Cantera</h1>
+        <p>Introduce los datos, elige un método de solución y visualiza el resultado en el gráfico 3D.</p>
+        
+        <div class="main-content">
+            <div class="input-section">
+                <div class="matrix">
+                    <h2>Composición de Canteras (%)</h2>
+                    <table>
+                        <tr><th></th><th>Arena</th><th>G. Fino</th><th>G. Grueso</th></tr>
+                        <tr>
+                            <td><b>Cantera 1</b></td>
+                            <td><input type="number" id="a11" value="52"></td>
+                            <td><input type="number" id="a12" value="30"></td>
+                            <td><input type="number" id="a13" value="18"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Cantera 2</b></td>
+                            <td><input type="number" id="a21" value="20"></td>
+                            <td><input type="number" id="a22" value="50"></td>
+                            <td><input type="number" id="a23" value="30"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Cantera 3</b></td>
+                            <td><input type="number" id="a31" value="25"></td>
+                            <td><input type="number" id="a32" value="20"></td>
+                            <td><input type="number" id="a33" value="55"></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="vector">
+                    <h2>Requerimientos (m³)</h2>
+                    <table>
+                        <tr><td><b>Arena</b></td><td><input type="number" id="b1" value="4800"></td></tr>
+                        <tr><td><b>G. Fino</b></td><td><input type="number" id="b2" value="5810"></td></tr>
+                        <tr><td><b>G. Grueso</b></td><td><input type="number" id="b3" value="5690"></td></tr>
+                    </table>
+                </div>
+
+                <div class="method-buttons">
+                    <h2>Resolver por:</h2>
+                    <button id="solveInverseBtn">Matriz Inversa</button>
+                    <button id="solveSeidelBtn">Gauss-Seidel</button>
+                    <button id="solveJacobiBtn">Jacobi</button>
+                    <button id="solveLUBtn">Descomposición LU</button>
+                </div>
+
+                <div id="results-container">
+                    <h2>Resultados (m³ a transportar)</h2>
+                    <p id="result-method"><b>Método:</b> --</p>
+                    <p id="result-x1"><b>Cantera 1 (x₁):</b> --</p>
+                    <p id="result-x2"><b>Cantera 2 (x₂):</b> --</p>
+                    <p id="result-x3"><b>Cantera 3 (x₃):</b> --</p>
+                </div>
+            </div>
+
+            <div class="plot-section">
+                <div id="plot"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
